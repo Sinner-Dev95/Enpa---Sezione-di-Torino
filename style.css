@@ -1,0 +1,21 @@
+/**
+ * Theme Name: Blocksy Child
+ * Description: Blocksy Child theme
+ * Author: Creative Themes
+ * Template: blocksy
+ * Text Domain: blocksy
+ */
+
+.wp-block-cover[data-vertical-spacing*=top],
+.hero-section [data-vertical-spacing*=top] {
+    padding-top: 0 !important;
+}
+
+.wpr-grid-pagination{
+    visibility: hidden !important;
+}
+
+.wpr-grid-pagination .elementor-clearfix .wpr-grid-pagination-default{
+    visibility: hidden !important;
+}
+
